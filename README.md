@@ -34,7 +34,7 @@
 
 <div align="center">
 
-[![Download Latest APK](https://img.shields.io/badge/Download%20Grid%20Launcher%20v2.2-7b2ff7?style=for-the-badge&logo=android&logoColor=white)](https://github.com/amambatani/Grid-Launcher/releases/latest/download/gridlauncher.apk)
+[![Download Latest APK](https://img.shields.io/badge/Download%20Grid%20Launcher%20v2.2-7b2ff7?style=for-the-badge&logo=android&logoColor=white)](https://github.com/amambatani/Grid_Launcher/releases/latest/download/gridlauncher.apk)
 
 </div>
 
